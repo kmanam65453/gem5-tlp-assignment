@@ -260,6 +260,6 @@ Detailed in `docs/README.md`
 ---
 
 **Prepared by:** Karthik Manam  
-**Course:** Neural Networks and Deep Learning (MSAI-531)  
+**Course:** Computer Architecture and Design  
 **Institution:** [Your University]  
 **Date:** February 3, 2026
