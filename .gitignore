@@ -1,0 +1,5 @@
+daxpy_mt
+*.pyc
+__pycache__
+gem5/build/
+
